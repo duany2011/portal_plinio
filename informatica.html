@@ -6,6 +6,21 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Desarrollo y Administración de Aplicaciones Informáticas | Politécnico Plinio Martínez</title>
     <link rel="stylesheet" href="styles.css">
+    <style>
+        @media (min-width: 901px) {
+            .informatics-gallery {
+                grid-template-columns: repeat(6, minmax(0, 1fr));
+            }
+
+            .informatics-gallery > img {
+                grid-column: span 2;
+            }
+
+            .informatics-gallery > img:nth-child(3n + 1):nth-last-child(2) {
+                grid-column: 2 / span 2;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -59,26 +74,23 @@
         <div class="section-title">
             <div class="eyebrow">GALERÍA</div>
             <h2>Experiencias de aprendizaje</h2>
-            <div class="gallery-grid"><img src="assets/informatica/informatica.jpg" alt="Robotica">
-                <img src="assets/robotica.jpg" alt="Robótica"><img src="assets/informatica/informatica001.jpg"
-                    alt="Informática"><img src="assets/informatica/informatica002.jpg" alt="Feria técnica">
-                <img src="assets/galeria4.jpg" alt="galeria4"><img src="assets/informatica/informatica003.jpg"
-                    alt="Eduacación Física1"><img src="assets/informatica/informatica004.jpg"
-                    alt="Proyecto de vida"><img src="assets/informatica/informatica005.jpg" alt="Proindustria"><img
-                    src="assets/informatica/informatica006.jpg" alt="Excursión"><img
-                    src="assets/informatica/informatica007.jpg" alt="Feria de ciencias"><img
-                    src="assets/informatica/informatica013.jpg" alt="Comunidad educativa"><img
-                    src="assets/informatica/informatica001.jpg" alt="Eduacación Física2"><img
-                    src="assets/informatica/informatica011.jpg" alt="galeria"><img src="assets/visita.jpg"
-                    alt="Actividad estudiantil">
-                <img src="assets/informatica/informatica010.jpg" alt="informatica">
-                <img src="assets/informatica/laboratorio.jpg" alt="informatica">
-                <img src="assets/informatica/laboratorio1.jpg" alt="informatica">
-                <img src="assets/informatica/laboratorio3.jpg" alt="informatica">
-
-
             </div>
-
+        <div class="gallery-grid informatics-gallery">
+            <img src="assets/informatica/informatica.jpg" alt="Robotica">
+            <img src="assets/robotica.jpg" alt="Robótica">
+            <img src="assets/informatica/informatica002.jpg" alt="Feria técnica">
+            <img src="assets/galeria4.jpg" alt="galeria4">
+            <img src="assets/informatica/informatica003.jpg" alt="Eduacación Física1">
+            <img src="assets/informatica/informatica004.jpg" alt="Proyecto de vida">
+            <img src="assets/informatica/informatica007.jpg" alt="Feria de ciencias">
+            <img src="assets/informatica/informatica013.jpg" alt="Comunidad educativa">
+            <img src="assets/informatica/informatica011.jpg" alt="galeria">
+            <img src="assets/visita.jpg" alt="Actividad estudiantil">
+            <img src="assets/informatica/informatica010.jpg" alt="informatica">
+            <img src="assets/informatica/laboratorio.jpg" alt="informatica">
+            <img src="assets/informatica/laboratorio1.jpg" alt="informatica">
+            <img src="assets/informatica/laboratorio3.jpg" alt="informatica">
+        </div>
     </section>
     <footer class="footer">
         <div class="footer-grid">
